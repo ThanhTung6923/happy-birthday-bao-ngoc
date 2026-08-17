@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday Bảo Ngọc ❤️</title>
+
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- =====================================================
+         CSS
+    ====================================================== -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         LOADING / OPENING
+    ====================================================== -->
+    <div id="loadingScreen" class="loading-screen">
+
+        <div class="loading-content">
+
+            <div class="loading-heart">
+                ♡
+            </div>
+
+            <p class="loading-small">
+                Một món quà nhỏ dành cho...
+            </p>
+
+            <h1>
+                Bảo Ngọc
+            </h1>
+
+            <p class="loading-sub">
+                Có một điều anh muốn em nhìn thấy...
+            </p>
+
+            <button id="startButton" class="start-button">
+                <span>💌</span>
+                Bắt đầu món quà
+            </button>
+
+        </div>
+
+        <div class="loading-stars"></div>
+
+    </div>
+
+
+    <!-- =====================================================
+         FIREWORK CANVAS
+    ====================================================== -->
+    <canvas id="fireworksCanvas"></canvas>
+
+
+    <!-- =====================================================
+         BACKGROUND
+    ====================================================== -->
+    <div class="stars"></div>
+
+    <div class="glow-orb orb-one"></div>
+    <div class="glow-orb orb-two"></div>
+
+
+    <!-- =====================================================
+         FLOATING HEARTS
+    ====================================================== -->
+    <div id="heartsContainer"></div>
+
+
+    <!-- =====================================================
+         MUSIC BUTTON
+    ====================================================== -->
+    <button
+        id="musicButton"
+        class="music-button"
+        aria-label="Bật tắt nhạc"
+    >
+        <span class="music-icon">🎵</span>
+
+        <span class="music-text">
+            Bật nhạc
+        </span>
+    </button>
+
+
+    <!-- =========================================================
+     SOUNDCLOUD MUSIC PLAYER
+    ========================================================= -->
+
+    <iframe
+        id="soundcloudPlayer"
+        title="Birthday Music"
+        width="1"
+        height="1"
+        scrolling="no"
+        frameborder="no"
+        allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/hieuthuhai/sinhnhatitsyourbirthday&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false&visual=false&color=%23ff4f91">
+    </iframe>
+
+    <script src="https://w.soundcloud.com/player/api.js"></script>
+
+
+    <!-- =====================================================
+         NAVIGATION
+    ====================================================== -->
+    <nav class="section-nav">
+
+        <a
+            href="#section1"
+            class="nav-item active"
+            data-section="section1"
+        >
+            <span>01</span>
+            <small>Bắt đầu</small>
+        </a>
+
+        <a
+            href="#section2"
+            class="nav-item"
+            data-section="section2"
+        >
+            <span>02</span>
+            <small>Về em</small>
+        </a>
+
+        <a
+            href="#section3"
+            class="nav-item"
+            data-section="section3"
+        >
+            <span>03</span>
+            <small>Sinh nhật</small>
+        </a>
+
+        <a
+            href="#section4"
+            class="nav-item"
+            data-section="section4"
+        >
+            <span>04</span>
+            <small>Lá thư</small>
+        </a>
+
+        <a
+            href="#section5"
+            class="nav-item"
+            data-section="section5"
+        >
+            <span>05</span>
+            <small>Bí mật</small>
+        </a>
+
+    </nav>
+
+
+    <!-- =====================================================
+         SECTION 01 - HERO
+    ====================================================== -->
+    <section
+        id="section1"
+        class="section hero-section"
+    >
+
+        <div class="section-number">
+            <strong>01</strong>
+            <span>THE BEGINNING</span>
+        </div>
+
+
+        <!-- Decorative elements -->
+        <div class="hero-decoration decoration-one">
+            ♡
+        </div>
+
+        <div class="hero-decoration decoration-two">
+            ✦
+        </div>
+
+        <div class="hero-decoration decoration-three">
+            ♡
+        </div>
+
+
+        <!-- Hero content -->
+        <div class="hero-content">
+
+            <p class="eyebrow hero-eyebrow">
+                ✨ TODAY IS A SPECIAL DAY ✨
+            </p>
+
+            <h1 class="hero-title">
+                Happy Birthday
+            </h1>
+
+            <h2 class="hero-name">
+                Bảo Ngọc
+            </h2>
+
+            <div class="hero-line"></div>
+
+            <p class="hero-description">
+                Hôm nay không phải là một ngày bình thường...
+                <br>
+                Vì hôm nay là ngày một cô gái thật đặc biệt xuất hiện trên thế giới này. ❤️
+            </p>
+
+
+            <!-- Scroll button -->
+            <a
+                href="#section2"
+                class="scroll-button"
+            >
+                <span class="scroll-label">
+                    Cuộn xuống
+                </span>
+
+                <span class="scroll-circle">
+                    <b>↓</b>
+                </span>
+            </a>
+
+        </div>
+
+
+        <div class="hero-bottom-note">
+            scroll to discover something special
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SECTION 02 - ABOUT HER
+    ====================================================== -->
+    <section
+        id="section2"
+        class="section about-section"
+    >
+
+        <div class="section-number">
+            <strong>02</strong>
+            <span>ABOUT HER</span>
+        </div>
+
+
+        <div class="content-container">
+
+            <!-- Section heading -->
+            <div class="section-heading reveal">
+
+                <p class="eyebrow">
+                    🌷 A LITTLE ABOUT YOU
+                </p>
+
+                <h2>
+                    Một chút về em
+                </h2>
+
+                <div class="heading-line"></div>
+
+                <p class="heading-subtitle">
+                    Có một người mà anh muốn dành riêng vài dòng...
+                </p>
+
+            </div>
+
+
+            <!-- =================================================
+                 ABOUT GRID
+            ================================================== -->
+            <div class="about-grid reveal">
+
+
+                <!-- ==============================
+                     MAIN PHOTO
+                =============================== -->
+                <div class="photo-frame-main">
+
+                    <div class="photo-tape"></div>
+
+                    <div class="photo-card photo-large">
+
+                        <img
+                            src="images/anh1.jpg"
+                            alt="Bảo Ngọc"
+                            class="zoomable-image"
+                        >
+
+                        <div class="photo-overlay">
+
+                            <span class="overlay-heart">
+                                ♡
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <p class="photo-caption">
+                        Một nụ cười thật đẹp... ❤️
+                    </p>
+
+                </div>
+
+
+                <!-- ==============================
+                     ABOUT TEXT
+                =============================== -->
+                <div class="about-text">
+
+                    <span class="quote-mark">
+                        “
+                    </span>
+
+                    <p>
+                        Có những người bước vào cuộc đời chúng ta
+                        một cách rất bình thường...
+                    </p>
+
+                    <p>
+                        Nhưng chẳng hiểu từ lúc nào,
+                        sự xuất hiện của họ lại trở thành
+                        một điều thật đặc biệt.
+                    </p>
+
+                    <p>
+                        Và đối với anh...
+                        <strong>
+                            em chính là một người như thế.
+                        </strong>
+                    </p>
+
+                    <div class="about-divider"></div>
+
+                    <p class="handwritten-note">
+                        Mong em luôn giữ được nụ cười này nhé. ❤️
+                    </p>
+
+                    <div class="small-heart">
+                        ❤️
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 ALBUM
+            ================================================== -->
+            <div class="album reveal">
+
+                <div class="album-title">
+
+                    <div class="album-icon">
+                        📸
+                    </div>
+
+                    <div>
+
+                        <span class="album-small-title">
+                            LITTLE MEMORIES
+                        </span>
+
+                        <h3>
+                            Những khoảnh khắc của em
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Album grid -->
+                <div class="album-grid">
+
+
+                    <!-- PHOTO 01 -->
+                    <div class="album-photo photo-1">
+
+                        <span class="photo-number">
+                            01
+                        </span>
+
+                        <img
+                            src="images/anh2.jpg"
+                            alt="Bảo Ngọc"
+                            class="zoomable-image"
+                        >
+
+                        <div class="album-hover">
+                            <span>♡</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 02 -->
+                    <div class="album-photo photo-2">
+
+                        <span class="photo-number">
+                            02
+                        </span>
+
+                        <img
+                            src="images/anh3.jpg"
+                            alt="Bảo Ngọc"
+                            class="zoomable-image"
+                        >
+
+                        <div class="album-hover">
+                            <span>♡</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 03 -->
+                    <div class="album-photo photo-3">
+
+                        <span class="photo-number">
+                            03
+                        </span>
+
+                        <img
+                            src="images/anh4.jpg"
+                            alt="Bảo Ngọc"
+                            class="zoomable-image"
+                        >
+
+                        <div class="album-hover">
+                            <span>♡</span>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHOTO 04 -->
+                    <div class="album-photo photo-4">
+
+                        <span class="photo-number">
+                            04
+                        </span>
+
+                        <img
+                            src="images/anh5.jpg"
+                            alt="Bảo Ngọc"
+                            class="zoomable-image"
+                        >
+
+                        <div class="album-hover">
+                            <span>♡</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <p class="album-caption">
+                    “Có những khoảnh khắc chỉ vài giây thôi,
+                    nhưng khi nhớ lại... lại thấy thật lâu.”
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         IMAGE LIGHTBOX
+    ====================================================== -->
+    <div
+        id="imageLightbox"
+        class="image-lightbox"
+    >
+
+        <button
+            id="closeLightbox"
+            class="lightbox-close"
+            aria-label="Đóng ảnh"
+        >
+            ×
+        </button>
+
+
+        <button
+            id="prevImage"
+            class="lightbox-arrow lightbox-prev"
+            aria-label="Ảnh trước"
+        >
+            ‹
+        </button>
+
+
+        <div class="lightbox-content">
+
+            <img
+                id="lightboxImage"
+                src=""
+                alt="Bảo Ngọc"
+            >
+
+            <p id="lightboxCaption">
+                Bảo Ngọc ❤️
+            </p>
+
+        </div>
+
+
+        <button
+            id="nextImage"
+            class="lightbox-arrow lightbox-next"
+            aria-label="Ảnh tiếp theo"
+        >
+            ›
+        </button>
+
+    </div>
+
+
+    <!-- =====================================================
+         SECTION 03 - BIRTHDAY
+    ====================================================== -->
+    <section
+        id="section3"
+        class="section birthday-section"
+    >
+
+        <div class="section-number">
+            <strong>03</strong>
+            <span>YOUR SPECIAL DAY</span>
+        </div>
+
+
+        <div class="birthday-glow"></div>
+
+
+        <div class="birthday-content reveal">
+
+            <p class="eyebrow">
+                🎂 IT'S YOUR DAY
+            </p>
+
+            <h2 class="birthday-title">
+                Chúc mừng sinh nhật
+            </h2>
+
+            <h3 class="birthday-name">
+                em ❤️
+            </h3>
+
+            <p class="wish-text">
+                Ước một điều đi...
+                <br>
+                rồi thổi nến nhé!
+            </p>
+
+
+            <!-- =================================================
+                 CAKE
+            ================================================== -->
+            <div
+                id="cake"
+                class="cake"
+            >
+
+                <div class="cake-shadow"></div>
+
+
+                <!-- Candle 1 -->
+                <div class="candle candle1">
+                    <div class="flame"></div>
+                </div>
+
+
+                <!-- Candle 2 -->
+                <div class="candle candle2">
+                    <div class="flame"></div>
+                </div>
+
+
+                <!-- Candle 3 -->
+                <div class="candle candle3">
+                    <div class="flame"></div>
+                </div>
+
+
+                <!-- Cake top -->
+                <div class="cake-top">
+
+                    <div class="cake-decoration">
+                        ❤️
+                    </div>
+
+                </div>
+
+
+                <!-- Cake middle -->
+                <div class="cake-middle">
+                    HAPPY
+                </div>
+
+
+                <!-- Cake bottom -->
+                <div class="cake-bottom">
+                    BIRTHDAY
+                </div>
+
+            </div>
+
+
+            <!-- Blow candle -->
+            <button
+                id="blowCandleButton"
+                class="blow-candle-button"
+            >
+                🕯️ Thổi nến
+            </button>
+
+
+            <p
+                id="wishMessage"
+                class="wish-message"
+            >
+                Điều ước của em...
+                mong nó sẽ thành sự thật. ✨
+            </p>
+
+
+            <!-- =================================================
+                 COUNTDOWN
+            ================================================== -->
+            <div class="countdown-title">
+                MỘT NGÀY ĐẶC BIỆT
+            </div>
+
+
+            <div class="countdown">
+
+                <!-- Days -->
+                <div class="time-box">
+
+                    <strong id="days">
+                        00
+                    </strong>
+
+                    <span>
+                        Ngày
+                    </span>
+
+                </div>
+
+
+                <div class="time-separator">
+                    :
+                </div>
+
+
+                <!-- Hours -->
+                <div class="time-box">
+
+                    <strong id="hours">
+                        00
+                    </strong>
+
+                    <span>
+                        Giờ
+                    </span>
+
+                </div>
+
+
+                <div class="time-separator">
+                    :
+                </div>
+
+
+                <!-- Minutes -->
+                <div class="time-box">
+
+                    <strong id="minutes">
+                        00
+                    </strong>
+
+                    <span>
+                        Phút
+                    </span>
+
+                </div>
+
+
+                <div class="time-separator">
+                    :
+                </div>
+
+
+                <!-- Seconds -->
+                <div class="time-box">
+
+                    <strong id="seconds">
+                        00
+                    </strong>
+
+                    <span>
+                        Giây
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SECTION 04 - LETTER
+    ====================================================== -->
+    <section
+        id="section4"
+        class="section letter-section"
+    >
+
+        <div class="section-number">
+            <strong>04</strong>
+            <span>A LETTER FOR YOU</span>
+        </div>
+
+
+        <div class="letter-wrapper">
+
+
+            <!-- Section heading -->
+            <div class="section-heading reveal">
+
+                <p class="eyebrow">
+                    💌 SOMETHING FROM MY HEART
+                </p>
+
+                <h2>
+                    Một bức thư dành cho em
+                </h2>
+
+                <div class="heading-line"></div>
+
+                <p class="heading-subtitle">
+                    Những điều đôi khi anh không biết nói thành lời...
+                </p>
+
+            </div>
+
+
+            <!-- =================================================
+                 ENVELOPE
+            ================================================== -->
+            <div class="envelope reveal">
+
+                <div class="envelope-top"></div>
+
+                <div class="envelope-seal">
+                    ❤️
+                </div>
+
+
+                <!-- Letter paper -->
+                <div class="letter-paper">
+
+                    <div class="letter-date">
+                        20 . 08 . 2026
+                    </div>
+
+
+                    <div class="letter-header">
+
+                        <span>
+                            💌
+                        </span>
+
+                        <h3>
+                            Gửi em
+                        </h3>
+
+                    </div>
+
+
+                    <!-- Typewriter text -->
+                    <div
+                        id="letterText"
+                        class="letter-text"
+                    ></div>
+
+
+                    <div
+                        id="letterCursor"
+                        class="letter-cursor"
+                    ></div>
+
+
+                    <!-- Signature -->
+                    <div
+                        id="letterSignature"
+                        class="letter-signature"
+                    >
+
+                        <span>
+                            Với tất cả sự chân thành,
+                        </span>
+
+                        <strong>
+                            Anh ❤️
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SECTION 05 - SECRET
+    ====================================================== -->
+    <section
+        id="section5"
+        class="section secret-section"
+    >
+
+        <div class="section-number">
+            <strong>05</strong>
+            <span>A LITTLE SECRET</span>
+        </div>
+
+
+        <div class="secret-particles"></div>
+
+
+        <div class="secret-content reveal">
+
+            <p class="eyebrow">
+                🌹 ONE LAST THING
+            </p>
+
+
+            <div class="secret-heart-big">
+                ♡
+            </div>
+
+
+            <h2>
+                Anh có một điều muốn nói...
+            </h2>
+
+
+            <p class="secret-intro">
+                Nhưng mà...
+                <br>
+                em phải tự mình mở nó ra.
+            </p>
+
+
+            <!-- Secret button -->
+            <button
+                id="secretButton"
+                class="secret-button"
+            >
+
+                <span>
+                    💖
+                </span>
+
+                <span>
+                    Bấm vào đây nếu em muốn biết một bí mật...
+                </span>
+
+                <b>
+                    →
+                </b>
+
+            </button>
+
+
+            <p class="secret-bottom">
+                Made with love, just for you.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SECRET MODAL
+    ====================================================== -->
+    <div
+        id="secretModal"
+        class="secret-modal"
+    >
+
+        <div class="secret-box">
+
+
+            <!-- Close -->
+            <button
+                id="closeSecret"
+                class="close-secret"
+                aria-label="Đóng"
+            >
+                ×
+            </button>
+
+
+            <div class="secret-icon">
+                ❤️
+            </div>
+
+
+            <p class="secret-small">
+                BÍ MẬT CỦA ANH
+            </p>
+
+
+            <div class="secret-line"></div>
+
+
+            <h2>
+                Có một điều...
+            </h2>
+
+
+            <p>
+                Là anh mong em luôn vui,
+                luôn hạnh phúc,
+                và nếu có thể...
+            </p>
+
+
+            <p class="secret-big">
+                anh muốn được nhìn thấy
+                <br>
+                nụ cười của em thật lâu. ❤️
+            </p>
+
+
+            <p>
+                Chúc em một tuổi mới thật đẹp,
+                thật bình yên và thật nhiều yêu thương.
+            </p>
+
+
+            <strong class="final-wish">
+                Happy Birthday, em! 🎂❤️
+            </strong>
+
+
+            <div class="secret-heart">
+                💗
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         TOAST
+    ====================================================== -->
+    <div
+        id="toast"
+        class="toast"
+    >
+        ❤️ Một điều nhỏ dành cho em...
+    </div>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
